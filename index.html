@@ -151,7 +151,7 @@ footer{text-align:center;font-size:12.5px;color:var(--gray);padding:24px;border-
 </div>
 </section>
 </main>
-<footer>🌊 ASF — Associação Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/praias/melhores-praias-iniciantes-litoral-norte-sp.html" style="color:var(--primary)">Guia completo de praias para iniciantes</a></footer>
+<footer>🌊 ASF — Associação Surf Feminino · <a href="https://asf.surf/praias/melhores-praias-iniciantes-litoral-norte-sp.html" style="color:var(--primary)">Guia completo de praias para iniciantes</a></footer>
 <script>
 const praias=[
 {nome:'Praia da Baleia',cidade:'São Sebastião',nivel:'iniciante',fundo:'areia',swell:'S/SE',epoca:'Ano todo; mais consistente no inverno',acesso:'km 173 da Rio-Santos, estacionamento na orla',dica:'Ondas suaves e previsíveis, ótima para primeira prancha de espuma.'},
@@ -184,7 +184,7 @@ function render(f){grid.innerHTML='';praias.filter(p=>f==='todas'||p.nivel===f).
 document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filtros button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render(b.dataset.f);});
 render('todas');
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
